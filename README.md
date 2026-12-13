@@ -51,6 +51,5 @@
 <h2 align="center">Who I Am</h2>
 
 * 🚀 **Currently working on:** The team
-* 🌱 **Learning:** C++, x64, translators, soft skills
 * 💬 **Ask me about:** coding, best solutions
 * ⚡ **Interests:** chess, checkers, learning

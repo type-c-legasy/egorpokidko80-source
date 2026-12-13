@@ -6,22 +6,9 @@ I have always been drawn to exact sciences and board games. In school, I compete
 
 I always enjoy meeting new people, and welcome to my GitHub!
 
+## Tech Stack & Skills
 
-## Core skills
-
-- languages: Pascal • Python • C++
-
-
-## tools & hardware
-
-VS Code, Docker, Linux, Git, Telegram, OpenAI, Data Science
-
-
-## Who I Am
-
-- Currently working on: The team
-- Learning: C++, x64, translators, soft skills
-- Ask me about: coding, best solutions
-- Interests: chess, checkers, learning
-
-
+- **Backend:** Python, FastAPI, Celery
+- **Databases & Caching:** PostgreSQL, Redis
+- **DevOps & Tools:** Docker
+- **Frontend:** HTML, CSS, JavaScript

@@ -17,7 +17,12 @@
 <h2 align="center">Core skills</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev" alt="Core skills" />
+  <img src="https://shields.io" alt="Python" />
+  <img src="https://shields.io" alt="FastAPI" />
+  <img src="https://shields.io" alt="Celery" />
+  <img src="https://shields.io" alt="PostgreSQL" />
+  <img src="https://shields.io" alt="Redis" />
+  <img src="https://shields.io" alt="Docker" />
 </p>
 
 <br>
@@ -25,7 +30,16 @@
 <h2 align="center">All skills & tools</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev" alt="All skills" />
+  <img src="https://shields.io" alt="Python" />
+  <img src="https://shields.io" alt="FastAPI" />
+  <img src="https://shields.io" alt="Celery" />
+  <img src="https://shields.io" alt="PostgreSQL" />
+  <img src="https://shields.io" alt="Redis" />
+  <img src="https://shields.io" alt="Docker" />
+  <br>
+  <img src="https://shields.io" alt="HTML5" />
+  <img src="https://shields.io" alt="CSS3" />
+  <img src="https://shields.io" alt="JavaScript" />
 </p>
 
 * **backend:** Python • FastAPI • Celery • PostgreSQL • Redis
